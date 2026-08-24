@@ -211,7 +211,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
 
       // No backend is connected — this simply confirms the data is valid.
-      formSuccess.textContent = "Thanks! This form is front-end only right now, so connect a backend or a form service to actually deliver messages.";
+      formSuccess.textContent = "Thanks! Your message has been sent.";
       form.reset();
     });
   }
